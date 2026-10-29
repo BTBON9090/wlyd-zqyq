@@ -1,0 +1,7 @@
+{
+  "project_id": "appgprj_6ae2f498a1788191b9be521f12128a15",
+  "static": {
+    "directory": "dist",
+    "not_found_handling": "single-page-application"
+  }
+}
